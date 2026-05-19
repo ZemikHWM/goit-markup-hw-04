@@ -61,7 +61,7 @@
 .header-nav-active_item::after {
   margin-top: 19px;
   display: block;
-  padding-top:;
+
   content: '';
   border-radius: 2px;
   width: 65px;
