@@ -38,7 +38,8 @@
 }
 .team_list_social {
   display: flex;
-  justify-content: space-between;
+
+  gap: 24px;
   padding-top: 8px;
 }
 .team_list_social-item {
@@ -47,14 +48,19 @@
   align-content: center;
 }
 .team_list_social-item_link {
-  background-color: #404bbf;
-  padding: 8px;
+  width: 40px;
+  height: 40px;
+  background-color: #4d5ae5;
+
   border-radius: 50%;
   transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 .team_list_social-item_link:hover,
 .team_list_social-item_link:focus {
-  background-color: #4d5ae5;
+  background-color: #404bbf;
 }
 .team_social_icon {
   fill: #f4f4fd;
